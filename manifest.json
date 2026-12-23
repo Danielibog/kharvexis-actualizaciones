@@ -12,6 +12,14 @@
           "size": 12828,
           "sha256": "cd06d36a3eb53401877b49a63b5522a1df7c0c20d77e6092a18af8bd0fbd9237",
           "notes": "Botón de pausa para continuar o volver al inicio"
+        },
+        {
+          "id": "0.2.0-2",
+          "content_version": 2,
+          "file": "packs/0.2.0/0.2.0-2.pck",
+          "size": 283692,
+          "sha256": "08870be095cf984f711fbc4f30a98d005baa36442ed406d9ec91ae0a402a1e1d",
+          "notes": "Bosque de los Caídos: tres mazmorras, tres clases, jefes, botín, niveles y ciudad"
         }
       ]
     }
