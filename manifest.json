@@ -76,6 +76,14 @@
           "size": 195112,
           "sha256": "372d0477ae273937e0696a1ae05ebee52be125cb35511f339e4a0e6b22c94684",
           "notes": "Tierras Umbrías: tres mazmorras nuevas (niveles 75 a 90), Nythra, el Manto del vacío, la dificultad Infierno y dos rasgos de élite"
+        },
+        {
+          "id": "0.2.0-10",
+          "content_version": 10,
+          "file": "packs/0.2.0/0.2.0-10.pck",
+          "size": 207052,
+          "sha256": "9ba650c8229ff323e8c3097c205d8f39ae81f92a895cc97d1a8ff9e313192ddc",
+          "notes": "Dominio Celestial: tres mazmorras nuevas (niveles 90 a 110), Seraphiel, las Alas quebradas y la rareza Ancestral"
         }
       ]
     }
