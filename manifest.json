@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "latest_app_version": "0.2.0",
-  "apk_url": "",
+  "latest_app_version": "0.3.0",
+  "apk_url": "https://github.com/Danielibog/kharvexis-actualizaciones/raw/main/descargas/kharvexis-0.3.0.apk",
   "apps": {
     "0.2.0": {
       "packs": [
@@ -182,6 +182,9 @@
           "notes": "Nuevo aspecto: mazmorras de piedra azul con runas, arcos, cristales y antorchas, y criaturas redibujadas con ojos encendidos."
         }
       ]
+    },
+    "0.3.0": {
+      "packs": []
     }
   }
 }
