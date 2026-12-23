@@ -140,6 +140,14 @@
           "size": 139908,
           "sha256": "5a996c99553c20c86fa42d94f25a58f4eb3cf3a38b016579ef1ea37686ffadcc",
           "notes": "Talentos mayores y culminantes para las seis clases, y un almacén en la ciudad."
+        },
+        {
+          "id": "0.2.0-18",
+          "content_version": 18,
+          "file": "packs/0.2.0/0.2.0-18.pck",
+          "size": 179424,
+          "sha256": "678e5cdf0d4581e565a3ffada7e633294edab9e3a9e58975cdddaf80f4ee43fc",
+          "notes": "Los enemigos rodean los muros. Cada clase tiene ahora tres ramas de talentos: 12 ramas nuevas con 72 talentos."
         }
       ]
     }
