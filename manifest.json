@@ -148,6 +148,14 @@
           "size": 179424,
           "sha256": "678e5cdf0d4581e565a3ffada7e633294edab9e3a9e58975cdddaf80f4ee43fc",
           "notes": "Los enemigos rodean los muros. Cada clase tiene ahora tres ramas de talentos: 12 ramas nuevas con 72 talentos."
+        },
+        {
+          "id": "0.2.0-19",
+          "content_version": 19,
+          "file": "packs/0.2.0/0.2.0-19.pck",
+          "size": 124768,
+          "sha256": "f661f6969d479fe70ec13b21f2679c9c5e091e1416dad7b1c57e2bf5698ece9f",
+          "notes": "Espejo en la ciudad: aspectos, estelas y mascotas que se compran con oro del juego y cambian cada lunes."
         }
       ]
     }
