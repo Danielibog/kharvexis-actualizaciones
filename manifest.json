@@ -60,6 +60,14 @@
           "size": 158752,
           "sha256": "9853326973fdc2a356248316e7aa71dbbe3c3dd5d50e90e5877e2efd0bd61e29",
           "notes": "Abismo Glacial: tres mazmorras, cuatro enemigos, tres jefes y el Corazón congelado"
+        },
+        {
+          "id": "0.2.0-8",
+          "content_version": 8,
+          "file": "packs/0.2.0/0.2.0-8.pck",
+          "size": 226676,
+          "sha256": "2192fdca457c617610040dca5d70e0ce2cc46e6da574aa373752a99ff6e1d1fc",
+          "notes": "Reino Sumergido: tres mazmorras, cuatro enemigos, tres jefes, el Tridente abisal y objetos Míticos"
         }
       ]
     }
