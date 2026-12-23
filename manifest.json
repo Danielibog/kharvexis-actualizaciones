@@ -84,6 +84,14 @@
           "size": 207052,
           "sha256": "9ba650c8229ff323e8c3097c205d8f39ae81f92a895cc97d1a8ff9e313192ddc",
           "notes": "Dominio Celestial: tres mazmorras nuevas (niveles 90 a 110), Seraphiel, las Alas quebradas y la rareza Ancestral"
+        },
+        {
+          "id": "0.2.0-11",
+          "content_version": 11,
+          "file": "packs/0.2.0/0.2.0-11.pck",
+          "size": 254340,
+          "sha256": "9032cb801e5a0c2103d587ef9e1b5aa59c493272913c9ed21d1c1e0ce84cedae",
+          "notes": "El Abismo de Kharvexis: última región, Kharvex y el final de la historia, la Reliquia primordial y la dificultad Abismo, que no tiene límite."
         }
       ]
     }
