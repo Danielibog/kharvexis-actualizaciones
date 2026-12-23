@@ -36,6 +36,14 @@
           "size": 158300,
           "sha256": "30b66e715e59b8df289486cec2751a07ecc54e0964521b4da20d5214a0ab28ff",
           "notes": "Catacumbas de Vhalgor: tres mazmorras, cinco enemigos y tres jefes nuevos"
+        },
+        {
+          "id": "0.2.0-5",
+          "content_version": 5,
+          "file": "packs/0.2.0/0.2.0-5.pck",
+          "size": 169736,
+          "sha256": "c6fc3c466a786fe8999529dcb0b865e3e5ef23a53b082e4c8223675dd759e3eb",
+          "notes": "Tres clases nuevas: Asesino, Paladín y Nigromante"
         }
       ]
     }
