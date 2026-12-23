@@ -92,6 +92,14 @@
           "size": 254340,
           "sha256": "9032cb801e5a0c2103d587ef9e1b5aa59c493272913c9ed21d1c1e0ce84cedae",
           "notes": "El Abismo de Kharvexis: última región, Kharvex y el final de la historia, la Reliquia primordial y la dificultad Abismo, que no tiene límite."
+        },
+        {
+          "id": "0.2.0-12",
+          "content_version": 12,
+          "file": "packs/0.2.0/0.2.0-12.pck",
+          "size": 139828,
+          "sha256": "c5a8f5787d951c3aab6de6a6037957be40c0b8dd582988ad8ebbeffacc72c658",
+          "notes": "Torre infinita con jefe cada 10 pisos y Constelaciones del Abismo desde el nivel 61."
         }
       ]
     }
