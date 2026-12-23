@@ -132,6 +132,14 @@
           "size": 203188,
           "sha256": "5d6f35d0b0de49b269fb0e1327ade0063f69348217a5b3e654a04b14936879ea",
           "notes": "Temporada Luna de Sangre: el Castillo Carmesí, la Condesa, veinte premios y aspectos para tu personaje."
+        },
+        {
+          "id": "0.2.0-17",
+          "content_version": 17,
+          "file": "packs/0.2.0/0.2.0-17.pck",
+          "size": 139908,
+          "sha256": "5a996c99553c20c86fa42d94f25a58f4eb3cf3a38b016579ef1ea37686ffadcc",
+          "notes": "Talentos mayores y culminantes para las seis clases, y un almacén en la ciudad."
         }
       ]
     }
