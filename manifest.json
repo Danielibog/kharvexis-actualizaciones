@@ -156,6 +156,14 @@
           "size": 124768,
           "sha256": "f661f6969d479fe70ec13b21f2679c9c5e091e1416dad7b1c57e2bf5698ece9f",
           "notes": "Espejo en la ciudad: aspectos, estelas y mascotas que se compran con oro del juego y cambian cada lunes."
+        },
+        {
+          "id": "0.2.0-20",
+          "content_version": 20,
+          "file": "packs/0.2.0/0.2.0-20.pck",
+          "size": 178356,
+          "sha256": "87951a39869380cdee00135aba7453b2efbf06f08b989e58fb2e0082e3780c7c",
+          "notes": "Eventos de fin de semana, gemas que se ganan jugando y apariencias legendarias. Los enemigos ya no se atascan en las columnas."
         }
       ]
     }
