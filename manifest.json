@@ -184,7 +184,16 @@
       ]
     },
     "0.3.0": {
-      "packs": []
+      "packs": [
+        {
+          "id": "0.3.0-23",
+          "content_version": 23,
+          "file": "packs/0.3.0/0.3.0-23.pck",
+          "size": 1319112,
+          "sha256": "ac562b1edf623e4bce225f4ba7d8ac54b98e203dc7e4a2b3389a7dd870286828",
+          "notes": "Presentación de Ibogix Studios al abrir el juego y nueva pantalla de inicio con la ilustración de Kharvexis."
+        }
+      ]
     }
   }
 }
