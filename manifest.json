@@ -100,6 +100,14 @@
           "size": 139828,
           "sha256": "c5a8f5787d951c3aab6de6a6037957be40c0b8dd582988ad8ebbeffacc72c658",
           "notes": "Torre infinita con jefe cada 10 pisos y Constelaciones del Abismo desde el nivel 61."
+        },
+        {
+          "id": "0.2.0-13",
+          "content_version": 13,
+          "file": "packs/0.2.0/0.2.0-13.pck",
+          "size": 97448,
+          "sha256": "5865283ccb82c969c6ea7a11869b85dbb744b056f185beaab9f1799f39d9abd8",
+          "notes": "Encantamiento en la forja: cambia afijos y añade propiedades especiales. La bolsa se puede ampliar con oro."
         }
       ]
     }
