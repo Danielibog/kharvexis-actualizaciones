@@ -124,6 +124,14 @@
           "size": 124908,
           "sha256": "0490024e3dd974adb182b97cc09ce2811e0d6b05f8dd0d508471b5880d292638",
           "notes": "Desafío diario: una mazmorra al día con dos reglas especiales, premio y racha."
+        },
+        {
+          "id": "0.2.0-16",
+          "content_version": 16,
+          "file": "packs/0.2.0/0.2.0-16.pck",
+          "size": 203188,
+          "sha256": "5d6f35d0b0de49b269fb0e1327ade0063f69348217a5b3e654a04b14936879ea",
+          "notes": "Temporada Luna de Sangre: el Castillo Carmesí, la Condesa, veinte premios y aspectos para tu personaje."
         }
       ]
     }
