@@ -192,6 +192,14 @@
           "size": 1319112,
           "sha256": "ac562b1edf623e4bce225f4ba7d8ac54b98e203dc7e4a2b3389a7dd870286828",
           "notes": "Presentación de Ibogix Studios al abrir el juego y nueva pantalla de inicio con la ilustración de Kharvexis."
+        },
+        {
+          "id": "0.3.0-24",
+          "content_version": 24,
+          "file": "packs/0.3.0/0.3.0-24.pck",
+          "size": 434960,
+          "sha256": "34f7c04df70b2b2b959c0d2f9299d812d26f772ac56dea27e090ead2dc8119d7",
+          "notes": "Pantalla completa: el juego ocupa toda la pantalla en celulares, plegables y tablets, sin bordes negros"
         }
       ]
     }
