@@ -52,6 +52,14 @@
           "size": 178492,
           "sha256": "7f776143b7a51dc091a60c297232a4df30a32962fb2117c91111295ce9cf27ce",
           "notes": "Fosas de Ignar: tres mazmorras, cuatro enemigos, tres jefes y el Martillo ígneo"
+        },
+        {
+          "id": "0.2.0-7",
+          "content_version": 7,
+          "file": "packs/0.2.0/0.2.0-7.pck",
+          "size": 158752,
+          "sha256": "9853326973fdc2a356248316e7aa71dbbe3c3dd5d50e90e5877e2efd0bd61e29",
+          "notes": "Abismo Glacial: tres mazmorras, cuatro enemigos, tres jefes y el Corazón congelado"
         }
       ]
     }
