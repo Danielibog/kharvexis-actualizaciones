@@ -28,6 +28,14 @@
           "size": 1122224,
           "sha256": "fb8179df28a2d002344baf7eced6566f4c28e36f36e8672493beed24b0f990c1",
           "notes": "Música y sonido, misiones diarias y semanales, logros y colección"
+        },
+        {
+          "id": "0.2.0-4",
+          "content_version": 4,
+          "file": "packs/0.2.0/0.2.0-4.pck",
+          "size": 158300,
+          "sha256": "30b66e715e59b8df289486cec2751a07ecc54e0964521b4da20d5214a0ab28ff",
+          "notes": "Catacumbas de Vhalgor: tres mazmorras, cinco enemigos y tres jefes nuevos"
         }
       ]
     }
