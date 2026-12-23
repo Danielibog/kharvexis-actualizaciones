@@ -68,6 +68,14 @@
           "size": 226676,
           "sha256": "2192fdca457c617610040dca5d70e0ce2cc46e6da574aa373752a99ff6e1d1fc",
           "notes": "Reino Sumergido: tres mazmorras, cuatro enemigos, tres jefes, el Tridente abisal y objetos Míticos"
+        },
+        {
+          "id": "0.2.0-9",
+          "content_version": 9,
+          "file": "packs/0.2.0/0.2.0-9.pck",
+          "size": 195112,
+          "sha256": "372d0477ae273937e0696a1ae05ebee52be125cb35511f339e4a0e6b22c94684",
+          "notes": "Tierras Umbrías: tres mazmorras nuevas (niveles 75 a 90), Nythra, el Manto del vacío, la dificultad Infierno y dos rasgos de élite"
         }
       ]
     }
