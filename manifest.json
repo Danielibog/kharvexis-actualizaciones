@@ -116,6 +116,14 @@
           "size": 125540,
           "sha256": "2605e3965e3e3ee7e46db649bb7a4a87a2de3a58f73e163ee5be6a08a7508312",
           "notes": "Ocho mascotas que te acompañan. Las guardan los jefes de cada región."
+        },
+        {
+          "id": "0.2.0-15",
+          "content_version": 15,
+          "file": "packs/0.2.0/0.2.0-15.pck",
+          "size": 124908,
+          "sha256": "0490024e3dd974adb182b97cc09ce2811e0d6b05f8dd0d508471b5880d292638",
+          "notes": "Desafío diario: una mazmorra al día con dos reglas especiales, premio y racha."
         }
       ]
     }
