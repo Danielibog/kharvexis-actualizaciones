@@ -172,6 +172,14 @@
           "size": 100860,
           "sha256": "6d79af172f84c1ba606906ff9d782541b56c41de2bfa1772d2287282236d6bbc",
           "notes": "Guía para los primeros minutos y ayuda en cada menú con el botón ?"
+        },
+        {
+          "id": "0.2.0-22",
+          "content_version": 22,
+          "file": "packs/0.2.0/0.2.0-22.pck",
+          "size": 905920,
+          "sha256": "e2ab69b2c60dbe7388b4bc44737d7aa25bedcf9890ed81dfba2a2cee5e96aa95",
+          "notes": "Nuevo aspecto: mazmorras de piedra azul con runas, arcos, cristales y antorchas, y criaturas redibujadas con ojos encendidos."
         }
       ]
     }
