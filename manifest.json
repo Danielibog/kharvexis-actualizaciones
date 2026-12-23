@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "latest_app_version": "0.2.0",
+  "apk_url": "",
+  "apps": {
+    "0.2.0": {
+      "packs": [
+        {
+          "id": "0.2.0-1",
+          "content_version": 1,
+          "file": "packs/0.2.0/0.2.0-1.pck",
+          "size": 12828,
+          "sha256": "cd06d36a3eb53401877b49a63b5522a1df7c0c20d77e6092a18af8bd0fbd9237",
+          "notes": "Botón de pausa para continuar o volver al inicio"
+        }
+      ]
+    }
+  }
+}
