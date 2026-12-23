@@ -108,6 +108,14 @@
           "size": 97448,
           "sha256": "5865283ccb82c969c6ea7a11869b85dbb744b056f185beaab9f1799f39d9abd8",
           "notes": "Encantamiento en la forja: cambia afijos y añade propiedades especiales. La bolsa se puede ampliar con oro."
+        },
+        {
+          "id": "0.2.0-14",
+          "content_version": 14,
+          "file": "packs/0.2.0/0.2.0-14.pck",
+          "size": 125540,
+          "sha256": "2605e3965e3e3ee7e46db649bb7a4a87a2de3a58f73e163ee5be6a08a7508312",
+          "notes": "Ocho mascotas que te acompañan. Las guardan los jefes de cada región."
         }
       ]
     }
