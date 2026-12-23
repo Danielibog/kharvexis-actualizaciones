@@ -44,6 +44,14 @@
           "size": 169736,
           "sha256": "c6fc3c466a786fe8999529dcb0b865e3e5ef23a53b082e4c8223675dd759e3eb",
           "notes": "Tres clases nuevas: Asesino, Paladín y Nigromante"
+        },
+        {
+          "id": "0.2.0-6",
+          "content_version": 6,
+          "file": "packs/0.2.0/0.2.0-6.pck",
+          "size": 178492,
+          "sha256": "7f776143b7a51dc091a60c297232a4df30a32962fb2117c91111295ce9cf27ce",
+          "notes": "Fosas de Ignar: tres mazmorras, cuatro enemigos, tres jefes y el Martillo ígneo"
         }
       ]
     }
