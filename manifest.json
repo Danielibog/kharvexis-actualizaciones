@@ -164,6 +164,14 @@
           "size": 178356,
           "sha256": "87951a39869380cdee00135aba7453b2efbf06f08b989e58fb2e0082e3780c7c",
           "notes": "Eventos de fin de semana, gemas que se ganan jugando y apariencias legendarias. Los enemigos ya no se atascan en las columnas."
+        },
+        {
+          "id": "0.2.0-21",
+          "content_version": 21,
+          "file": "packs/0.2.0/0.2.0-21.pck",
+          "size": 100860,
+          "sha256": "6d79af172f84c1ba606906ff9d782541b56c41de2bfa1772d2287282236d6bbc",
+          "notes": "Guía para los primeros minutos y ayuda en cada menú con el botón ?"
         }
       ]
     }
