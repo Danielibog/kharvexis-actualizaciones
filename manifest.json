@@ -208,6 +208,14 @@
           "size": 85756,
           "sha256": "57c4a1f2cd84df2919be5fedc213e3b5e76efccf62d92df1401bbef6af051816",
           "notes": "Mazmorras y ciudad con más vida: mesas, barriles, estanterías, cráneos, velas negras y rojas, huesos, estandartes, grietas y suciedad"
+        },
+        {
+          "id": "0.3.0-26",
+          "content_version": 26,
+          "file": "packs/0.3.0/0.3.0-26.pck",
+          "size": 4339256,
+          "sha256": "68b758de28fed8b0419f80988b7e795ecebaf87152ff0a5665e5a8ad1797f4b6",
+          "notes": "Menú principal nuevo con tus ilustraciones, en lugar de la ciudad"
         }
       ]
     }
