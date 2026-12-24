@@ -224,6 +224,14 @@
           "size": 240236,
           "sha256": "6608d2d4571245708fa197698281b194e17aa7180b792ea2223a3f229f5ade77",
           "notes": "Ventanas y letra nuevas, con el estilo de los menús"
+        },
+        {
+          "id": "0.3.0-28",
+          "content_version": 28,
+          "file": "packs/0.3.0/0.3.0-28.pck",
+          "size": 668796,
+          "sha256": "110913107f50af1d3f156a33911f3966932c3f91bf1e5e051c9604b0cfb47565",
+          "notes": "Mazmorras grandes con el estilo de tu imagen"
         }
       ]
     }
