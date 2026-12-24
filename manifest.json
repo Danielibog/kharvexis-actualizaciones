@@ -232,6 +232,14 @@
           "size": 668796,
           "sha256": "110913107f50af1d3f156a33911f3966932c3f91bf1e5e051c9604b0cfb47565",
           "notes": "Mazmorras grandes con el estilo de tu imagen"
+        },
+        {
+          "id": "0.3.0-29",
+          "content_version": 29,
+          "file": "packs/0.3.0/0.3.0-29.pck",
+          "size": 2968424,
+          "sha256": "ea5b45d2f8246ea97d7f26e7e34653e912aabb41decc773a4bfe79151ede89d3",
+          "notes": "Criaturas nuevas, esqueleto con escudo y primer jefe más fuerte"
         }
       ]
     }
