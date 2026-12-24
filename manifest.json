@@ -216,6 +216,14 @@
           "size": 4339256,
           "sha256": "68b758de28fed8b0419f80988b7e795ecebaf87152ff0a5665e5a8ad1797f4b6",
           "notes": "Menú principal nuevo con tus ilustraciones, en lugar de la ciudad"
+        },
+        {
+          "id": "0.3.0-27",
+          "content_version": 27,
+          "file": "packs/0.3.0/0.3.0-27.pck",
+          "size": 240236,
+          "sha256": "6608d2d4571245708fa197698281b194e17aa7180b792ea2223a3f229f5ade77",
+          "notes": "Ventanas y letra nuevas, con el estilo de los menús"
         }
       ]
     }
