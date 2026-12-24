@@ -200,6 +200,14 @@
           "size": 434960,
           "sha256": "34f7c04df70b2b2b959c0d2f9299d812d26f772ac56dea27e090ead2dc8119d7",
           "notes": "Pantalla completa: el juego ocupa toda la pantalla en celulares, plegables y tablets, sin bordes negros"
+        },
+        {
+          "id": "0.3.0-25",
+          "content_version": 25,
+          "file": "packs/0.3.0/0.3.0-25.pck",
+          "size": 85756,
+          "sha256": "57c4a1f2cd84df2919be5fedc213e3b5e76efccf62d92df1401bbef6af051816",
+          "notes": "Mazmorras y ciudad con más vida: mesas, barriles, estanterías, cráneos, velas negras y rojas, huesos, estandartes, grietas y suciedad"
         }
       ]
     }
