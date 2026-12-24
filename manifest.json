@@ -248,6 +248,14 @@
           "size": 96552,
           "sha256": "2e9c41ec3db19d46cf70c2b9e0b05f859cad3d9e7d732f9e9e900c3a116a70d9",
           "notes": "Corregido: los jefes ya usan todos sus ataques. Botón para salir de la mazmorra"
+        },
+        {
+          "id": "0.3.0-31",
+          "content_version": 31,
+          "file": "packs/0.3.0/0.3.0-31.pck",
+          "size": 291292,
+          "sha256": "7eb71cfa0465e0993087bf815d27e9ec3300914c2715614699133268bdc6e916",
+          "notes": "Los seis héroes y las trece mascotas tienen dibujo nuevo, con el mismo estilo que las criaturas"
         }
       ]
     }
