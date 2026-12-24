@@ -256,6 +256,14 @@
           "size": 291292,
           "sha256": "7eb71cfa0465e0993087bf815d27e9ec3300914c2715614699133268bdc6e916",
           "notes": "Los seis héroes y las trece mascotas tienen dibujo nuevo, con el mismo estilo que las criaturas"
+        },
+        {
+          "id": "0.3.0-32",
+          "content_version": 32,
+          "file": "packs/0.3.0/0.3.0-32.pck",
+          "size": 95568,
+          "sha256": "1c098326d86e743624bcaf03f38ac671228c221194c8b3a40bb3d7dae9179685",
+          "notes": "Ataques nuevos para los enemigos: tajos, piquetes, estallidos y soplos con aviso rojo. Ya no embisten todos"
         }
       ]
     }
