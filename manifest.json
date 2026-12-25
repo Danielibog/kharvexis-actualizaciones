@@ -264,6 +264,14 @@
           "size": 95568,
           "sha256": "1c098326d86e743624bcaf03f38ac671228c221194c8b3a40bb3d7dae9179685",
           "notes": "Ataques nuevos para los enemigos: tajos, piquetes, estallidos y soplos con aviso rojo. Ya no embisten todos"
+        },
+        {
+          "id": "0.3.0-33",
+          "content_version": 33,
+          "file": "packs/0.3.0/0.3.0-33.pck",
+          "size": 15848,
+          "sha256": "59a19e3888e9293f81e52d4f3a2a66aa55a76e3e6fd9bce69ab5ce4436f35bb7",
+          "notes": "El joystick queda fijo en su sitio"
         }
       ]
     }
