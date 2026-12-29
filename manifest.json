@@ -272,6 +272,14 @@
           "size": 15848,
           "sha256": "59a19e3888e9293f81e52d4f3a2a66aa55a76e3e6fd9bce69ab5ce4436f35bb7",
           "notes": "El joystick queda fijo en su sitio"
+        },
+        {
+          "id": "0.3.0-34",
+          "content_version": 34,
+          "file": "packs/0.3.0/0.3.0-34.pck",
+          "size": 181540,
+          "sha256": "cc4686fb45af936f504c044a606932a0c9b57248fb538ef94d27a04c02d77815",
+          "notes": "Paquetes de consumibles y elixires temporales con gemas"
         }
       ]
     }
